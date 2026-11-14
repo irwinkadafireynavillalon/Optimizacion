@@ -1,0 +1,11 @@
+{
+  "name": "Towers KDF",
+  "description": "Suite de IA multimodal sin límites con videollamada en vivo, escudo antirastreo DNS/IP/MAC, buscador de ciberinteligencia OSINT y estudio generativo de imagen y video.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

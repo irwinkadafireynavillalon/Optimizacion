@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Towers KDF</string>
+    <string name="nav_chat">Bóveda IA</string>
+    <string name="nav_videocall">Videollamada</string>
+    <string name="nav_osint">Inteligencia</string>
+    <string name="nav_shield">Blindaje</string>
+    <string name="nav_studio">Estudio</string>
+    <string name="security_prototype_notice">Aviso de Seguridad: Clave API incluida en el prototipo vía BuildConfig. No compartas el archivo APK públicamente.</string>
+    <string name="chat_placeholder">Consulta sin límites, analiza archivos o investiga objetivos...</string>
+    <string name="osint_target_placeholder">Dominio, URL o IP (ej. cloudflare.com, torproject.org)</string>
+    <string name="studio_prompt_placeholder">Describe la imagen o video a generar o editar...</string>
+</resources>
